@@ -18563,7 +18563,7 @@
 # Hardware Origin-bound Second Factor Support
 - name: security.webauth.webauthn
   type: bool
-  value: true
+  value: false
   mirror: always
 
 # WebAuthn CTAP2 support
