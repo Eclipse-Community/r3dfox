@@ -12053,6 +12053,7 @@
   type: RelaxedAtomicUint32
   mirror: always
   value: 0
+#endif
 
 #ifdef XP_WIN
 
